@@ -1,0 +1,30 @@
+[
+  {
+    "method": "bm25",
+    "questions": 32,
+    "answerable": 24,
+    "unanswerable": 8,
+    "top1_correct": 22,
+    "recall_at_3_count": 22,
+    "top1_accuracy": 0.9167,
+    "recall_at_3": 0.9167,
+    "unanswerable_abstained": 5,
+    "abstention_recall": 0.625,
+    "unsupported_answers": 3,
+    "answered": 25
+  },
+  {
+    "method": "vector",
+    "questions": 32,
+    "answerable": 24,
+    "unanswerable": 8,
+    "top1_correct": 24,
+    "recall_at_3_count": 24,
+    "top1_accuracy": 1.0,
+    "recall_at_3": 1.0,
+    "unanswerable_abstained": 5,
+    "abstention_recall": 0.625,
+    "unsupported_answers": 3,
+    "answered": 27
+  }
+]

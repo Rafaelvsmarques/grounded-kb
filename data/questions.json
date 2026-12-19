@@ -1,0 +1,130 @@
+[
+  {
+    "question": "VPN gateway and DNS timeout on remote connection",
+    "expected": "KB-01"
+  },
+  {
+    "question": "Falha de conexão em acesso remoto pelo VPN",
+    "expected": "KB-01"
+  },
+  {
+    "question": "Locked account and recovery of MFA methods",
+    "expected": "KB-02"
+  },
+  {
+    "question": "Usuário com conta bloqueada e senha esquecida",
+    "expected": "KB-02"
+  },
+  {
+    "question": "Webhook receives HTTP 429, Retry-After header",
+    "expected": "KB-03"
+  },
+  {
+    "question": "API atingiu limite de requisições",
+    "expected": "KB-03"
+  },
+  {
+    "question": "Verify restored backup with manifest checksum",
+    "expected": "KB-04"
+  },
+  {
+    "question": "Restauração da cópia de backup",
+    "expected": "KB-04"
+  },
+  {
+    "question": "Suspicious phishing email attachment",
+    "expected": "KB-05"
+  },
+  {
+    "question": "Mensagem fraudulenta de phishing com link suspeito",
+    "expected": "KB-05"
+  },
+  {
+    "question": "Printer queue stuck",
+    "expected": "KB-06"
+  },
+  {
+    "question": "Impressoras não imprimem e fila está parada",
+    "expected": "KB-06"
+  },
+  {
+    "question": "Verify SHA-256 integrity of a digital file after transfer",
+    "expected": "KB-07"
+  },
+  {
+    "question": "Integridade de evidência digital: hash sha256",
+    "expected": "KB-07"
+  },
+  {
+    "question": "Application crash reproduction steps and version",
+    "expected": "KB-08"
+  },
+  {
+    "question": "Aplicativo trava após atualização",
+    "expected": "KB-08"
+  },
+  {
+    "question": "How to prune a lemon tree during winter",
+    "expected": null
+  },
+  {
+    "question": "Receita para assar bolo de chocolate",
+    "expected": null
+  },
+  {
+    "question": "What is the orbit of Neptune",
+    "expected": null
+  },
+  {
+    "question": "Calendário escolar e matrícula em curso de francês",
+    "expected": null
+  },
+  {
+    "question": "vpn conectivty gatway tmeout",
+    "expected": "KB-01"
+  },
+  {
+    "question": "How do I recover my blocked login after losing the authenticator?",
+    "expected": "KB-02"
+  },
+  {
+    "question": "Too many requests from an integration; how should I back off?",
+    "expected": "KB-03"
+  },
+  {
+    "question": "Can I verify the contents of recovered copies without touching production?",
+    "expected": "KB-04"
+  },
+  {
+    "question": "A suspcious phising attachment asks me for information",
+    "expected": "KB-05"
+  },
+  {
+    "question": "Printng device queu stalled",
+    "expected": "KB-06"
+  },
+  {
+    "question": "How should I compare file digests to a known value?",
+    "expected": "KB-07"
+  },
+  {
+    "question": "App keeps crashing; collecting reproducable symptoms",
+    "expected": "KB-08"
+  },
+  {
+    "question": "How to replace toner in a specific printer cartridge?",
+    "expected": null
+  },
+  {
+    "question": "What is the legal status of a digital signature?",
+    "expected": null
+  },
+  {
+    "question": "How do I configure a VPN gateway with a vendor-specific CLI?",
+    "expected": null
+  },
+  {
+    "question": "How do I get a refund for a canceled flight ticket?",
+    "expected": null
+  }
+]

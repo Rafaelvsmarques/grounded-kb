@@ -104,7 +104,7 @@ class KnowledgeIndex:
 
     def vector(self, query: str) -> list[tuple[float, Document]]:
         q = self.make_vector(features(query))
-        # Retain a penalty for out-of-vocabulary query features to reduce false positives.
+        # Mantenha a penalização por termos fora do vocabulário para reduzir falsos positivos.
         all_q = features(query)
         known_fraction = sum(weight for feature, weight in all_q.items() if feature in self.feature_df)
         total = sum(all_q.values()) or 1

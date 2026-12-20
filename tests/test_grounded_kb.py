@@ -40,7 +40,7 @@ class IndexTests(unittest.TestCase):
                 self.assertNotIn("answer_source", response)
 
     def test_top_k_validation(self):
-        for k in (0, 11):
+        for k in (0, 11, True, False, 2.5, "2", None):
             with self.assertRaises(ValueError):
                 self.index.search("VPN", top_k=k)
         with self.assertRaises(ValueError):
@@ -67,8 +67,9 @@ class IndexTests(unittest.TestCase):
         self.assertEqual(vector["unsupported_answers"], 3)
 
     def test_unknown_expected_source(self):
-        with self.assertRaises(ValueError):
-            evaluate(self.index, [{"question": "VPN issue", "expected": "unknown"}], "vector")
+        for expected in ("unknown", ["KB-01"], {"source": "KB-01"}):
+            with self.subTest(expected=expected), self.assertRaises(ValueError):
+                evaluate(self.index, [{"question": "VPN issue", "expected": expected}], "vector")
 
     def test_corpus_duplicate_rejected(self):
         docs = json.loads(DEFAULT_KB.read_text(encoding="utf-8"))

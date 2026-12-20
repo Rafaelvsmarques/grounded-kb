@@ -117,7 +117,7 @@ class KnowledgeIndex:
             raise ValueError("Unsupported retrieval mode")
         if not isinstance(query, str) or not 1 <= len(query.strip()) <= 500:
             raise ValueError("Query must contain 1–500 characters")
-        if not 1 <= top_k <= 10:
+        if type(top_k) is not int or not 1 <= top_k <= 10:
             raise ValueError("top_k must be 1–10")
         results = getattr(self, mode)(query)
         results.sort(key=lambda item: (-item[0], item[1].id))
@@ -137,7 +137,9 @@ def evaluate(index: KnowledgeIndex, questions: list[dict], mode: str) -> dict:
         raise ValueError("Expected a nonempty labeled question list")
     known_docs = {d.id for d in index.docs}
     if any(not isinstance(q, dict) or "question" not in q or "expected" not in q
-           or (q["expected"] is not None and q["expected"] not in known_docs) for q in questions):
+           or (q["expected"] is not None
+               and (not isinstance(q["expected"], str) or q["expected"] not in known_docs))
+           for q in questions):
         raise ValueError("Each question must have a question string and expected source ID or null")
     answerable = rank1 = rank3 = unanswerable = rejected = answered = unsupported_answers = 0
     details = []

@@ -1,4 +1,11 @@
 # Grounded KB
+
+[Código da busca](grounded_kb.py) · [Testes](tests/) · [Português](#português)
+
+### Quando a busca deve ficar sem resposta?
+
+Pesquise **API returns HTTP 429** e confira o trecho que sustenta o resultado. Depois, pergunte sobre a órbita de Netuno. A segunda consulta ajuda a avaliar se o limite de relevância evita sugestões fora do assunto.
+
 **Inspectable knowledge retrieval · Offline benchmark · Human-reviewed answers**
 
 A Python CLI that retrieves local knowledge documents and returns exact source passages, relevance scores and an explicit abstention when no result passes a threshold. It compares a lexical BM25 baseline with sparse word / character-trigram TF-IDF cosine retrieval (a local vector-style baseline, **not neural embeddings**). No cloud account, GPU, LLM, paid API or pip dependency is required.
